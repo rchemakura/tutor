@@ -1,0 +1,7 @@
+{
+  "name": "VReal Services - Tutoring & College Counseling",
+  "description": "A comprehensive platform offering high-school subject tutoring and expert college application counseling, featuring AI-powered essay reviews and subject Q&A.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
